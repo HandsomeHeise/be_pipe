@@ -1,0 +1,25 @@
+# build outputs
+be_pipe/build/
+be_pipe/bin/
+be_shim/BEClient_x64.dll
+third_party/kdmapper/x64/
+third_party/kdmapper/Intermediate/
+
+# copied proprietary binaries (not ours to redistribute)
+artifacts/
+backup/
+
+# logs & runtime state
+test/*.log
+be_pipe/scripts/*.log
+be_pipe/scripts/dbgview.log
+
+# misc
+*.pdb
+*.pfx
+*.orig
+*.user
+.vs/
+
+test/*.pml
+test/*.csv

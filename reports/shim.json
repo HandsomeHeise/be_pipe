@@ -1,0 +1,681 @@
+﻿[
+  {
+    "path": "C:\\Users\\Shadow\\be_bypass\\be_shim\\BEClient_x64.dll",
+    "size": 825856,
+    "machine": "0x8664",
+    "pe32plus": true,
+    "image_base": 6442450944,
+    "address_of_entry_point": 5088,
+    "characteristics": "0x2022",
+    "time_date_stamp": 1795890848,
+    "num_sections": 7,
+    "sections": [
+      {
+        "name": ".text",
+        "virtual_size": 475478,
+        "virtual_address": 4096,
+        "size_raw": 475648,
+        "ptr_raw": 1024,
+        "characteristics": 1610612768
+      },
+      {
+        "name": ".rdata",
+        "virtual_size": 283256,
+        "virtual_address": 483328,
+        "size_raw": 283648,
+        "ptr_raw": 476672,
+        "characteristics": 1073741888
+      },
+      {
+        "name": ".buildid",
+        "virtual_size": 69,
+        "virtual_address": 770048,
+        "size_raw": 512,
+        "ptr_raw": 760320,
+        "characteristics": 1073741888
+      },
+      {
+        "name": ".data",
+        "virtual_size": 57600,
+        "virtual_address": 774144,
+        "size_raw": 53760,
+        "ptr_raw": 760832,
+        "characteristics": 3221225536
+      },
+      {
+        "name": ".pdata",
+        "virtual_size": 10068,
+        "virtual_address": 835584,
+        "size_raw": 10240,
+        "ptr_raw": 814592,
+        "characteristics": 1073741888
+      },
+      {
+        "name": ".tls",
+        "virtual_size": 32,
+        "virtual_address": 847872,
+        "size_raw": 512,
+        "ptr_raw": 824832,
+        "characteristics": 3221225536
+      },
+      {
+        "name": ".reloc",
+        "virtual_size": 460,
+        "virtual_address": 851968,
+        "size_raw": 512,
+        "ptr_raw": 825344,
+        "characteristics": 1107296320
+      }
+    ],
+    "data_directories": [
+      {
+        "rva": 749512,
+        "size": 89
+      },
+      {
+        "rva": 749604,
+        "size": 140
+      },
+      {
+        "rva": 0,
+        "size": 0
+      },
+      {
+        "rva": 835584,
+        "size": 10068
+      },
+      {
+        "rva": 0,
+        "size": 0
+      },
+      {
+        "rva": 851968,
+        "size": 460
+      },
+      {
+        "rva": 770048,
+        "size": 28
+      },
+      {
+        "rva": 0,
+        "size": 0
+      },
+      {
+        "rva": 0,
+        "size": 0
+      },
+      {
+        "rva": 483536,
+        "size": 40
+      },
+      {
+        "rva": 0,
+        "size": 0
+      },
+      {
+        "rva": 0,
+        "size": 0
+      },
+      {
+        "rva": 750472,
+        "size": 728
+      },
+      {
+        "rva": 0,
+        "size": 0
+      },
+      {
+        "rva": 0,
+        "size": 0
+      },
+      {
+        "rva": 0,
+        "size": 0
+      }
+    ],
+    "exports": {
+      "name": "BEClient_x64.dll",
+      "base": 1,
+      "functions": [
+        {
+          "ordinal": 1,
+          "name": "GetVer",
+          "rva": 4128,
+          "forwarded": null
+        },
+        {
+          "ordinal": 2,
+          "name": "Init",
+          "rva": 4144,
+          "forwarded": null
+        }
+      ],
+      "dll": "BEClient_x64.dll"
+    },
+    "imports": [
+      {
+        "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+        "functions": [
+          {
+            "ordinal": null,
+            "name": "_execute_onexit_table"
+          },
+          {
+            "ordinal": null,
+            "name": "_exit"
+          },
+          {
+            "ordinal": null,
+            "name": "_initialize_onexit_table"
+          },
+          {
+            "ordinal": null,
+            "name": "_initterm"
+          },
+          {
+            "ordinal": null,
+            "name": "_initterm_e"
+          },
+          {
+            "ordinal": null,
+            "name": "_register_onexit_function"
+          },
+          {
+            "ordinal": null,
+            "name": "abort"
+          }
+        ]
+      },
+      {
+        "dll": "KERNEL32.dll",
+        "functions": [
+          {
+            "ordinal": null,
+            "name": "CreateProcessW"
+          },
+          {
+            "ordinal": null,
+            "name": "DeleteCriticalSection"
+          },
+          {
+            "ordinal": null,
+            "name": "EnterCriticalSection"
+          },
+          {
+            "ordinal": null,
+            "name": "GetLastError"
+          },
+          {
+            "ordinal": null,
+            "name": "InitializeCriticalSection"
+          },
+          {
+            "ordinal": null,
+            "name": "LeaveCriticalSection"
+          },
+          {
+            "ordinal": null,
+            "name": "RtlLookupFunctionEntry"
+          },
+          {
+            "ordinal": null,
+            "name": "RtlVirtualUnwind"
+          },
+          {
+            "ordinal": null,
+            "name": "Sleep"
+          },
+          {
+            "ordinal": null,
+            "name": "TlsGetValue"
+          },
+          {
+            "ordinal": null,
+            "name": "VirtualProtect"
+          },
+          {
+            "ordinal": null,
+            "name": "VirtualQuery"
+          }
+        ]
+      },
+      {
+        "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+        "functions": [
+          {
+            "ordinal": null,
+            "name": "__acrt_iob_func"
+          },
+          {
+            "ordinal": null,
+            "name": "__stdio_common_vfprintf"
+          },
+          {
+            "ordinal": null,
+            "name": "fwrite"
+          }
+        ]
+      },
+      {
+        "dll": "ntdll.dll",
+        "functions": [
+          {
+            "ordinal": null,
+            "name": "LdrFindEntryForAddress"
+          },
+          {
+            "ordinal": null,
+            "name": "LdrGetProcedureAddress"
+          },
+          {
+            "ordinal": null,
+            "name": "LdrLoadDll"
+          },
+          {
+            "ordinal": null,
+            "name": "LdrRegisterDllNotification"
+          },
+          {
+            "ordinal": null,
+            "name": "LdrUnloadDll"
+          },
+          {
+            "ordinal": null,
+            "name": "NtAlertThread"
+          },
+          {
+            "ordinal": null,
+            "name": "NtAlertThreadByThreadId"
+          },
+          {
+            "ordinal": null,
+            "name": "NtAllocateVirtualMemory"
+          },
+          {
+            "ordinal": null,
+            "name": "NtCancelIoFileEx"
+          },
+          {
+            "ordinal": null,
+            "name": "NtCancelSynchronousIoFile"
+          },
+          {
+            "ordinal": null,
+            "name": "NtClose"
+          },
+          {
+            "ordinal": null,
+            "name": "NtCreateFile"
+          },
+          {
+            "ordinal": null,
+            "name": "NtCreateNamedPipeFile"
+          },
+          {
+            "ordinal": null,
+            "name": "NtCreateSection"
+          },
+          {
+            "ordinal": null,
+            "name": "NtCreateThreadEx"
+          },
+          {
+            "ordinal": null,
+            "name": "NtDelayExecution"
+          },
+          {
+            "ordinal": null,
+            "name": "NtDeviceIoControlFile"
+          },
+          {
+            "ordinal": null,
+            "name": "NtFlushBuffersFile"
+          },
+          {
+            "ordinal": null,
+            "name": "NtFreeVirtualMemory"
+          },
+          {
+            "ordinal": null,
+            "name": "NtFsControlFile"
+          },
+          {
+            "ordinal": null,
+            "name": "NtLockFile"
+          },
+          {
+            "ordinal": null,
+            "name": "NtMapViewOfSection"
+          },
+          {
+            "ordinal": null,
+            "name": "NtOpenFile"
+          },
+          {
+            "ordinal": null,
+            "name": "NtOpenThread"
+          },
+          {
+            "ordinal": null,
+            "name": "NtQueryAttributesFile"
+          },
+          {
+            "ordinal": null,
+            "name": "NtQueryDirectoryFile"
+          },
+          {
+            "ordinal": null,
+            "name": "NtQueryInformationFile"
+          },
+          {
+            "ordinal": null,
+            "name": "NtQueryInformationProcess"
+          },
+          {
+            "ordinal": null,
+            "name": "NtQueryInformationThread"
+          },
+          {
+            "ordinal": null,
+            "name": "NtQueryObject"
+          },
+          {
+            "ordinal": null,
+            "name": "NtQuerySystemInformation"
+          },
+          {
+            "ordinal": null,
+            "name": "NtQueryVolumeInformationFile"
+          },
+          {
+            "ordinal": null,
+            "name": "NtReadFile"
+          },
+          {
+            "ordinal": null,
+            "name": "NtResumeThread"
+          },
+          {
+            "ordinal": null,
+            "name": "NtSetInformationFile"
+          },
+          {
+            "ordinal": null,
+            "name": "NtSetInformationObject"
+          },
+          {
+            "ordinal": null,
+            "name": "NtSetInformationVirtualMemory"
+          },
+          {
+            "ordinal": null,
+            "name": "NtTerminateProcess"
+          },
+          {
+            "ordinal": null,
+            "name": "NtUnlockFile"
+          },
+          {
+            "ordinal": null,
+            "name": "NtUnmapViewOfSection"
+          },
+          {
+            "ordinal": null,
+            "name": "NtWaitForAlertByThreadId"
+          },
+          {
+            "ordinal": null,
+            "name": "NtWaitForSingleObject"
+          },
+          {
+            "ordinal": null,
+            "name": "NtWriteFile"
+          },
+          {
+            "ordinal": null,
+            "name": "RtlActivateActivationContextEx"
+          },
+          {
+            "ordinal": null,
+            "name": "RtlAllocateHeap"
+          },
+          {
+            "ordinal": null,
+            "name": "RtlEnterCriticalSection"
+          },
+          {
+            "ordinal": null,
+            "name": "RtlEqualUnicodeString"
+          },
+          {
+            "ordinal": null,
+            "name": "RtlExitUserProcess"
+          },
+          {
+            "ordinal": null,
+            "name": "RtlFreeHeap"
+          },
+          {
+            "ordinal": null,
+            "name": "RtlGetActiveActivationContext"
+          },
+          {
+            "ordinal": null,
+            "name": "RtlGetCurrentDirectory_U"
+          },
+          {
+            "ordinal": null,
+            "name": "RtlGetFullPathName_U"
+          },
+          {
+            "ordinal": null,
+            "name": "RtlGetSystemTimePrecise"
+          },
+          {
+            "ordinal": null,
+            "name": "RtlLeaveCriticalSection"
+          },
+          {
+            "ordinal": null,
+            "name": "RtlQueryPerformanceCounter"
+          },
+          {
+            "ordinal": null,
+            "name": "RtlQueryPerformanceFrequency"
+          },
+          {
+            "ordinal": null,
+            "name": "RtlReleaseActivationContext"
+          },
+          {
+            "ordinal": null,
+            "name": "RtlReportSilentProcessExit"
+          },
+          {
+            "ordinal": null,
+            "name": "RtlSetCurrentDirectory_U"
+          },
+          {
+            "ordinal": null,
+            "name": "RtlUpcaseUnicodeChar"
+          }
+        ]
+      },
+      {
+        "dll": "api-ms-win-crt-heap-l1-1-0.dll",
+        "functions": [
+          {
+            "ordinal": null,
+            "name": "calloc"
+          },
+          {
+            "ordinal": null,
+            "name": "free"
+          }
+        ]
+      },
+      {
+        "dll": "api-ms-win-crt-string-l1-1-0.dll",
+        "functions": [
+          {
+            "ordinal": null,
+            "name": "strncmp"
+          }
+        ]
+      }
+    ],
+    "string_count": 3124,
+    "string_hits": [
+      {
+        "enc": "ascii",
+        "off": 77,
+        "s": "!This program cannot be run in DOS mode.$"
+      },
+      {
+        "enc": "ascii",
+        "off": 317135,
+        "s": ":MZurLcB<B"
+      },
+      {
+        "enc": "ascii",
+        "off": 339139,
+        "s": "tbE1"
+      },
+      {
+        "enc": "ascii",
+        "off": 476672,
+        "s": "C:\\Users\\Shadow\\be_bypass\\be_shim\\BEClient_x64_shim.c"
+      },
+      {
+        "enc": "ascii",
+        "off": 476772,
+        "s": "'DWORD' (aka 'unsigned long')"
+      },
+      {
+        "enc": "ascii",
+        "off": 476962,
+        "s": "  Unknown pseudo relocation protocol version %d."
+      },
+      {
+        "enc": "ascii",
+        "off": 477218,
+        "s": "  VirtualProtect failed with code 0x%x"
+      },
+      {
+        "enc": "ascii",
+        "off": 478240,
+        "s": "signed"
+      },
+      {
+        "enc": "ascii",
+        "off": 478247,
+        "s": "unsigned"
+      },
+      {
+        "enc": "ascii",
+        "off": 479689,
+        "s": ":Failed to read debug info from filesystem, trace may be incomplete"
+      },
+      {
+        "enc": "ascii",
+        "off": 479758,
+        "s": "Ran out of memory loading debug info, trace may be incomplete"
+      },
+      {
+        "enc": "ascii",
+        "off": 685920,
+        "s": " integer overflow:  +  cannot be represented in type "
+      },
+      {
+        "enc": "ascii",
+        "off": 689300,
+        "s": "EUDEPTTEU"
+      },
+      {
+        "enc": "ascii",
+        "off": 689682,
+        "s": "member access within"
+      },
+      {
+        "enc": "ascii",
+        "off": 689703,
+        "s": "member call on"
+      },
+      {
+        "enc": "ascii",
+        "off": 689825,
+        "s": " null pointer of type left shift of  by  places cannot be represented in type left shift of negative value shift exponent  is too large for -bit type  is negativepointer index expression with base 0x overflowed to 0xsubtraction of unsigned offset to 0xaddition of unsigned offset to 0xapplying non-zero offset to non-null pointer 0x produced null pointerapplying non-zero offset  to null pointerapplying zero offset to null pointerindex  out of bounds for type null pointer returned from function declared to never return nullnull pointer passed as argument , which is declared to never be nullnegation of ctz"
+      },
+      {
+        "enc": "ascii",
+        "off": 690439,
+        "s": "load of value , which is not valid for type passing zero to (), which is not a valid argument is outside the range of representable values of type division by zerodivision of  by -1 cannot be represented in type assumption of  byte alignment for pointer of type  failed"
+      },
+      {
+        "enc": "ascii",
+        "off": 742896,
+        "s": "BEClient_x64.dll"
+      },
+      {
+        "enc": "ascii",
+        "off": 744870,
+        "s": "VirtualProtect"
+      },
+      {
+        "enc": "ascii",
+        "off": 745294,
+        "s": "NtDeviceIoControlFile"
+      },
+      {
+        "enc": "ascii",
+        "off": 745592,
+        "s": "NtQuerySystemInformation"
+      },
+      {
+        "enc": "ascii",
+        "off": 746116,
+        "s": "RtlGetSystemTimePrecise"
+      },
+      {
+        "enc": "ascii",
+        "off": 746260,
+        "s": "RtlReportSilentProcessExit"
+      },
+      {
+        "enc": "ascii",
+        "off": 746402,
+        "s": "KERNEL32.dll"
+      },
+      {
+        "enc": "ascii",
+        "off": 760372,
+        "s": "BEClient_x64.pdb"
+      },
+      {
+        "enc": "utf16",
+        "off": 478048,
+        "s": "\\Device\\\\\\\\\\\\\\\\\\"
+      },
+      {
+        "enc": "utf16",
+        "off": 486440,
+        "s": "\\Device\\CNG"
+      },
+      {
+        "enc": "utf16",
+        "off": 486632,
+        "s": "\\Device\\Null\\Device\\NamedPipe\\"
+      },
+      {
+        "enc": "utf16",
+        "off": 684584,
+        "s": "\\DosDevices\\"
+      },
+      {
+        "enc": "utf16",
+        "off": 684700,
+        "s": "\\Device\\"
+      }
+    ]
+  }
+]
